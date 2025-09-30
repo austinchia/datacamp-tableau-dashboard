@@ -1,0 +1,21 @@
+OrderID,OrderDate,Category,Sub-Category,Region,State,Customer Segment,Sales,Quantity,Discount,Profit
+ORD-10000,2019-01-01,Furniture,Bookcases,East,Oregon,Small Business,3488.42,7,0.0,357.89
+ORD-10001,2019-01-02,Office Supplies,Binders,East,Nevada,Home Office,3601.37,2,0.0,1006.98
+ORD-10002,2019-01-03,Office Supplies,Binders,West,New York,Home Office,3430.45,1,0.0,533.36
+ORD-10003,2019-01-04,Technology,Machines,West,New York,Consumer,3650.67,1,0.0,179.24
+ORD-10004,2019-01-05,Office Supplies,Binders,South,Texas,Consumer,2977.63,5,0.0,508.82
+ORD-10005,2019-01-06,Office Supplies,Art,East,California,Consumer,2667.13,1,0.0,621.46
+ORD-10006,2019-01-07,Technology,Accessories,West,Oregon,Consumer,2470.58,7,0.1,321.24
+ORD-10007,2019-01-08,Office Supplies,Art,South,Illinois,Small Business,1628.34,2,0.0,167.79
+ORD-10008,2019-01-09,Furniture,Bookcases,Central,Michigan,Small Business,4940.22,12,0.1,1238.89
+ORD-10009,2019-01-10,Furniture,Bookcases,East,Nevada,Small Business,2165.7,5,0.0,360.08
+ORD-10010,2019-01-11,Technology,Laptops,South,Michigan,Small Business,4451.53,5,0.1,1009.16
+ORD-10011,2019-01-12,Office Supplies,Appliances,East,Virginia,Corporate,2519.15,5,0.0,168.78
+ORD-10012,2019-01-13,Technology,Phones,South,Colorado,Home Office,3422.65,11,0.3,155.39
+ORD-10013,2019-01-14,Furniture,Bookcases,Central,Michigan,Small Business,4928.09,2,0.0,1114.37
+ORD-10014,2019-01-15,Furniture,Furnishings,South,Georgia,Home Office,2414.84,6,0.1,261.81
+ORD-10015,2019-01-16,Furniture,Tables,East,Virginia,Home Office,1726.96,4,0.0,282.27
+ORD-10016,2019-01-17,Furniture,Bookcases,West,Nevada,Consumer,4349.46,3,0.0,766.2
+ORD-10017,2019-01-18,Technology,Machines,South,Oregon,Corporate,2937.96,7,0.0,722.45
+ORD-10018,2019-01-19,Technology,Copiers,West,New York,Small Business,893.36,7,0.0,281.55
+ORD-10019,2019-01-20,Office Supplies,Art,East,California,Corporate,987.23,11,0.0,59.85
